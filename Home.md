@@ -34,18 +34,18 @@ Make sure you can ping <nodename>.local from PC
 * cd /home/pi/dw1000_rpi/src
 * Set one node as initiator and all other nodes as responder
   * Responder nodes:
-   * Run ./dw1000_3msg RESPONSE_TYPE ID NUM_MSGS 
-   * RESPONSE_TYPE: RESP for ranging only, no data logging; RESPC for ranging with CIR logging on the responder
-   * ID: Each node should have a unique ID addressed from 0, 1,.. If there are 3 responders, set ID 0, 1, 2 on them
-   * NUM_MSGS: Number of messages to respond to. Set it to -1 for indefinite response since you can control the number of messages on the initiator
-   * Example ./dw1000_3msg RESPC 0 -1 
+    * Run ./dw1000_3msg RESPONSE_TYPE ID NUM_MSGS 
+    * RESPONSE_TYPE: RESP for ranging only, no data logging; RESPC for ranging with CIR logging on the responder
+    * ID: Each node should have a unique ID addressed from 0, 1,.. If there are 3 responders, set ID 0, 1, 2 on them
+    * NUM_MSGS: Number of messages to respond to. Set it to -1 for indefinite response since you can control the number of messages on the initiator
+    * Example ./dw1000_3msg RESPC 0 -1 
 
   * Initiator node
-   * Run ./dw1000_3msg INIT_TYPE NUM_RESP_NODES NUM_MSGS
-   * INIT_TYPE: INIT for ranging only, no data logging; INITC for ranging with CIR logging on the initiator
-   * NUM_RESP_NODES: Number of responder nodes. It initiates requests to nodes 0,1,..NUM_RESP_NODES-1. If you have setup 4 responder nodes with ID 0-3, then set NUM_RESP_NODES=4 on the responder
-   * NUM_MSGS: Number of messages to initiate. If NUM_RESP_NODES=4, and  NUM_MSGS=8, then it initiates first four messages to node 1-4, and the next 4 messages again to nodes 1-4. Set it to -1 for indefinite initiation.
-   * Example ./dw1000_3msg INITC 4 10 
+    * Run ./dw1000_3msg INIT_TYPE NUM_RESP_NODES NUM_MSGS
+    * INIT_TYPE: INIT for ranging only, no data logging; INITC for ranging with CIR logging on the initiator
+    * NUM_RESP_NODES: Number of responder nodes. It initiates requests to nodes 0,1,..NUM_RESP_NODES-1. If you have setup 4 responder nodes with ID 0-3, then set NUM_RESP_NODES=4 on the responder
+    * NUM_MSGS: Number of messages to initiate. If NUM_RESP_NODES=4, and  NUM_MSGS=8, then it initiates first four messages to node 1-4, and the next 4 messages again to nodes 1-4. Set it to -1 for indefinite initiation.
+    * Example ./dw1000_3msg INITC 4 10 
   * Notes: First start the responders, then start the initiator. 
 
 * Output files: 
