@@ -3,6 +3,7 @@ Welcome to the dw1000_rpi wiki!
 # Setting up DW nodes for collecting ranging and CIR data
 
 ## Hardware:
+[](CIR_DIAGNOSTICS_UWB/NwArch.png)
 ![](CIR_DIAGNOSTICS_UWB/RpiUwb.png)
 
 Each node has a DWM1000 cape+Rpi. The DWM1000 cape has the DWM1000 connected with Rpi on SPI1. DWM1000 is from Decawave and includes DW1000 IC + RF front end (both inside shield) + antenna. 
