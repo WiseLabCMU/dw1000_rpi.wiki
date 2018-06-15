@@ -3,8 +3,7 @@ Welcome to the dw1000_rpi wiki!
 # Setting up DW nodes for collecting ranging and CIR data
 
 ## Hardware:
-[](CIR_DIAGNOSTICS_UWB/NwArch.png)
-![](CIR_DIAGNOSTICS_UWB/RpiUwb.png)
+[[https://github.com/WiseLabCMU/CIR_DIAGNOSTICS_UWB/blob/master/RpiUwb.png]]
 
 Each node has a DWM1000 cape+Rpi. The DWM1000 cape has the DWM1000 connected with Rpi on SPI1. DWM1000 is from Decawave and includes DW1000 IC + RF front end (both inside shield) + antenna. 
 
@@ -23,7 +22,7 @@ Each node has a DWM1000 cape+Rpi. The DWM1000 cape has the DWM1000 connected wit
    * Note: spi 1 since spi1 is connected to the UWB on this module
 
 ## Network architecture:
-![](CIR_DIAGNOSTICS_UWB/NwArch.png)
+[[https://github.com/WiseLabCMU/CIR_DIAGNOSTICS_UWB/blob/master/NwArch.png]]
 Setup all nodes on the same network and connect the PC to the network.
 The nodes are named: apricot, blueberry, cranberry, derby, eggtart.
 Make sure you can ping <nodename>.local from PC 
@@ -63,4 +62,3 @@ Make sure you can ping <nodename>.local from PC
   * It plots CIR and computes confidence of LOS/NLOS based on CIR diagnostics 
 
 For notes on Decawave CIT, see APS006 https://www.decawave.com/application-notes
-
