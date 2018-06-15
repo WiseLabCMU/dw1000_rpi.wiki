@@ -8,8 +8,8 @@ Each node has a DWM1000 cape+Rpi. The DWM1000 cape has the DWM1000 connected wit
 
 ### Setup on the Rpi:
 * Write image
-** Get image from: https://www.raspberrypi.org/downloads/raspbian/ Raspbian Stretch Lite
-** Etcher: to write image
+  * Get image from: https://www.raspberrypi.org/downloads/raspbian/ Raspbian Stretch Lite
+  * Etcher: to write image
 * Configuring SSH
 * * Make a blank file with name “ssh” and save in boot repo 
 * Configuring SPI
