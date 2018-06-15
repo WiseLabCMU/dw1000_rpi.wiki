@@ -52,10 +52,10 @@ Make sure you can ping <nodename>.local from PC
   * Each ranging performs 3 message exchanges. I-R, R-I, I-R. If you log data on initiator, the data file has the CIR info from the second message. If you log data on the responder, the data file has the CIR info from first and third messages and the range information since all 3 messages are used to compute the range.
   * If you care only about CIR, it is sufficient to log only on the initiator.
   * The logged CSV file is of type exp<ID>_msg<MSG_NUMBER>_<NODE_TYPE>.csv
-  * ID: ID of responder node
-  * MSG_NUMBER: Message number on initiator
-  * NODE_TYPE: I or R based on initiator or responder
-  * The data is currently dumped in the format below. The Diagnostics registers are dumped, followed by the complex CIR values.
+    * ID: ID of responder node
+    * MSG_NUMBER: Message number on initiator
+    * NODE_TYPE: I or R based on initiator or responder
+  * TThe Diagnostics registers are dumped, followed by the complex CIR values.
 * Matlab:
   * To process the files logged on the responder, run PlotFromCsv.m
   * It plots CIR and computes confidence of LOS/NLOS based on CIR diagnostics 
