@@ -14,7 +14,7 @@ Each node has a DWM1000 cape+Rpi. The DWM1000 cape has the DWM1000 connected wit
 * * Make a blank file with name “ssh” and save in boot repo 
 * Configuring SPI
 * * Set to be active (by editing config.txt in boot as below or by sudo raspi-config)
-* * * # Uncomment some or all of these to enable the optional hardware interfaces
+* * * Uncomment some or all of these to enable the optional hardware interfaces
 * * * dtparam=spi=on
 * * * dtoverlay=enc28j60 
 * * * dtoverlay=spi1-2cs 
